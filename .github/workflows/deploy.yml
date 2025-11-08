@@ -4,7 +4,9 @@ on:
   push:
     branches:
       - master  # atau main jika branch utama kamu bernama main
-
+permissions:
+  contents: write
+  
 jobs:
   build:
     runs-on: ubuntu-latest
